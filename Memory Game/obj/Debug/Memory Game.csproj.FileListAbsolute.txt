@@ -1,0 +1,10 @@
+C:\Users\lenovo\source\repos\Memory Game\bin\Debug\Memory Game.exe.config
+C:\Users\lenovo\source\repos\Memory Game\bin\Debug\Memory Game.exe
+C:\Users\lenovo\source\repos\Memory Game\bin\Debug\Memory Game.pdb
+C:\Users\lenovo\source\repos\Memory Game\obj\Debug\Memory Game.csproj.AssemblyReference.cache
+C:\Users\lenovo\source\repos\Memory Game\obj\Debug\Memory_Game.Properties.Resources.resources
+C:\Users\lenovo\source\repos\Memory Game\obj\Debug\Memory Game.csproj.GenerateResource.cache
+C:\Users\lenovo\source\repos\Memory Game\obj\Debug\Memory Game.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\source\repos\Memory Game\obj\Debug\Memory Game.exe
+C:\Users\lenovo\source\repos\Memory Game\obj\Debug\Memory Game.pdb
+C:\Users\lenovo\source\repos\Memory Game\obj\Debug\Memory_Game.memorygame.resources
